@@ -1,8 +1,8 @@
-# skAInet LLC
+# skAInet
 
 **Every asset deserves a witness.**
 
-skAInet LLC is a pre-launch startup within the CDL Doha programme, led by
+skAInet is a pre-launch startup within the CDL Doha programme, led by
 Atiyeh Chatrsefid (CRO) and Stephan Bökelmann (CTO).
 
 ## WITNESS
